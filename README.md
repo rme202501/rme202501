@@ -1,16 +1,33 @@
-## Hi there 👋
+# Ryan Eto
 
-<!--
-**rme202501/rme202501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & Earth and Planetary Science** @ Harvard University '29
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ryan--eto-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ryan-eto/)
+[![Email](https://img.shields.io/badge/Email-ryaneto%40college.harvard.edu-EA4335?style=flat&logo=gmail)](mailto:ryaneto@college.harvard.edu)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About me
+
+I'm an undergraduate at Harvard focused on **CS** and **Earth and planetary science**, with experience in ML, data analysis, and mobile development. I work on AI climate model evaluation in Harvard's Kuang Lab (Cannon supercluster, SLURM, netCDF, Healpix) trying to determine the causes of model stability over long run times.
+
+---
+
+### Tech & tools
+
+`Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `netCDF` · `Matplotlib` · `Swift` · `Xcode` · `Firebase` · `SLURM` · `SSH`
+
+---
+
+### Featured repositories
+
+| Repository | Description |
+|------------|-------------|
+| **[hazel_weather](https://github.com/rme202501/hazel_weather)** | Weather and air pollution research (Harvard First Year Seminar): NOAA + HazeL sensor data, analysis with Pandas & Matplotlib, ML models with XGBoost and Scikit-learn. [Full write-up](https://tinyurl.com/retohazelreport). |
+| **[HideandCSeek50](https://github.com/SwiftlyNoah/HideAndCSeek50)** | Real-life Hide and Seek iPhone app (Harvard CS50 final project, team of 3). Built account login system, game and lobby systems, location sharing, in-game messaging, cross-lobby device timers, and on-map visualization (Xcode + Firebase). |
+
+---
+
+### Research
+
+**Harvard Kuang Lab** (2026 – present) — Researcher on atmospheric dynamics; evaluating robustness of AI climate models using SLURM, Pandas, netCDF, Healpix remapping, and SSH on Harvard's Cannon supercluster.
