@@ -9,7 +9,7 @@
 
 ### About me
 
-I'm an undergraduate at Harvard focused on **CS** and **Earth and planetary science**, with experience in ML, data analysis, and mobile development. I work on AI climate model evaluation in Harvard's Kuang Lab (Cannon supercluster, SLURM, netCDF, Healpix) trying to determine the causes of model stability over long run times.
+I'm an undergraduate at Harvard focused on **CS** and **Physics**, with a particular interest in atmospheric modeling. I specifically have experience in ML, data analysis, and mobile development. I work on AI climate model evaluation in Harvard's Kuang Lab trying to determine the causes of AI model stability over long run times (millenium scale).
 
 ---
 
