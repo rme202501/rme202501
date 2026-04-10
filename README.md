@@ -1,6 +1,6 @@
 # Ryan Eto
 
-**Computer Science & Earth and Planetary Science** @ Harvard University '29
+**Computer Science & Physics** @ Harvard University '29
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ryan--eto-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ryan-eto/)
 [![Email](https://img.shields.io/badge/Email-ryaneto%40college.harvard.edu-EA4335?style=flat&logo=gmail)](mailto:ryaneto@college.harvard.edu)
